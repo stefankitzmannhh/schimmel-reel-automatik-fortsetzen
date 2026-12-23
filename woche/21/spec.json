@@ -1,0 +1,148 @@
+{
+ "slug": "21_selbst_entfernen",
+ "title": "Reel #21 – Schimmel",
+ "date": "Do 31.12.2026",
+ "when": "2026-12-27T18:00",
+ "series": "schimmel",
+ "number": 15,
+ "scenes": [
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "SCHIMMEL",
+     "ink"
+    ],
+    [
+     "SELBST WEGMACHEN?",
+     "accent"
+    ]
+   ],
+   "emoji": "🧤",
+   "say": "Schimmel selbst wegmachen? Bis zu einer gewissen Größe ja.",
+   "q": "rubber gloves cleaning",
+   "clips": [
+    {
+     "id": 9375,
+     "x": 0.45
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": [
+    [
+     "NUR KLEINE",
+     "ink"
+    ],
+    [
+     "STELLEN",
+     "accent"
+    ]
+   ],
+   "items": [
+    {
+     "text": "Kleiner als etwa ein halber Quadratmeter",
+     "cue": "halber"
+    },
+    {
+     "text": "Nur oberflächlich",
+     "cue": "oberflächlich"
+    },
+    {
+     "text": "Handschuhe, FFP2-Maske, Brille",
+     "cue": "Handschuhe"
+    }
+   ],
+   "say": "Wenn die Stelle kleiner ist als etwa ein halber Quadratmeter und nur oberflächlich sitzt, darfst du selbst ran. Mit Handschuhen, FFP2-Maske und Schutzbrille.",
+   "q": "face mask gloves",
+   "clips": [
+    {
+     "id": 209147
+    },
+    {
+     "id": 85083,
+     "x": 0.55,
+     "ss": 2,
+     "cue": "Handschuhen"
+    },
+    {
+     "id": 34406,
+     "x": 0.5,
+     "ss": 3,
+     "cue": "FFP2"
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "GRÖSSER?",
+     "ink"
+    ],
+    [
+     "FACHFIRMA",
+     "accent"
+    ]
+   ],
+   "emoji": "⚠️",
+   "say": "Ist es mehr, oder bist du Allergiker, dann hol dir eine Fachfirma. Und ganz wichtig: Erst die Ursache klären.",
+   "q": "construction worker wall",
+   "clips": [
+    {
+     "id": 85081,
+     "x": 0.6,
+     "ss": 0
+    },
+    {
+     "id": 217379,
+     "x": 0.5,
+     "cue": "Ursache",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    [
+     "MEHR",
+     "ink"
+    ],
+    [
+     "SCHIMMEL-TIPPS?",
+     "accent"
+    ]
+   ],
+   "button": "FOLGEN",
+   "sub": "Schimmelberater aus Hamburg",
+   "say": "Mehr Schimmel-Tipps? Dann folg mir.",
+   "q": "cozy living room",
+   "clips": [
+    {
+     "id": 122355,
+     "x": 0.5,
+     "ss": 0
+    }
+   ]
+  }
+ ],
+ "caption": "Bis wann darf man Schimmel selbst entfernen? 🧤\nDas Umweltbundesamt sagt: kleine, oberflächliche Stellen bis etwa einen halben Quadratmeter – mit Handschuhen, FFP2-Maske und Schutzbrille.\nAlles darüber, tief sitzender Befall oder Allergiker im Haushalt: Fachfirma ran. Und ohne geklärte Ursache kommt er sowieso wieder.\nFragen? Ab in die Kommentare 👇",
+ "hashtags": [
+  "#schimmel",
+  "#schimmelvermeiden",
+  "#schimmelentfernen",
+  "#arbeitsschutz",
+  "#richtiglüften",
+  "#raumklima",
+  "#wohnungstipps",
+  "#mietwohnung",
+  "#hamburg",
+  "#luftfeuchtigkeit",
+  "#fyp"
+ ],
+ "facts": [
+  "UBA-Schimmelleitfaden: Kleiner, oberflächlicher Befall bis ca. 0,5 m² kann bei geklärter Ursache selbst entfernt werden; Schutz mit Handschuhen, FFP2, Schutzbrille; Allergiker/Immungeschwächte nicht selbst."
+ ]
+}

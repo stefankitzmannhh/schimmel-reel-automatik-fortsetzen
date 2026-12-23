@@ -1,0 +1,125 @@
+{
+ "slug": "27_scheiben_beschlagen",
+ "title": "Reel #27 – Nasse Scheibe am Morgen",
+ "date": "So 03.01.2027",
+ "when": "2027-01-03T18:00",
+ "series": "schimmel",
+ "number": 18,
+ "scenes": [
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "MORGENS",
+     "ink"
+    ],
+    [
+     "NASSE SCHEIBE?",
+     "accent"
+    ]
+   ],
+   "say": "Morgens läuft das Wasser an der Scheibe runter?",
+   "clips": [
+    {
+     "id": 42420,
+     "x": 0.55,
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "ERST WISCHEN",
+     "ink"
+    ],
+    [
+     "DANN LÜFTEN",
+     "accent"
+    ]
+   ],
+   "say": "Lass es nicht stehen. Es zieht in die Dichtung und in den Rahmen, und da fängt der Schimmel an. Einmal abwischen, dann das Fenster ganz auf.",
+   "clips": [
+    {
+     "id": 154376,
+     "x": 0.4,
+     "ss": 0
+    },
+    {
+     "id": 85087,
+     "x": 0.57,
+     "ss": 0,
+     "cue": "abwischen"
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "JEDEN MORGEN?",
+     "ink"
+    ],
+    [
+     "URSACHE SUCHEN",
+     "accent"
+    ]
+   ],
+   "say": "Passiert das jeden Morgen, ist zu viel Feuchte im Raum oder es ist zu kalt. Stell dir ein Hygrometer hin, dann weißt du es.",
+   "clips": [
+    {
+     "id": 364656,
+     "x": 0.6,
+     "ss": 0
+    },
+    {
+     "id": 86867,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "Stell"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    [
+     "MEHR",
+     "ink"
+    ],
+    [
+     "SCHIMMEL-TIPPS?",
+     "accent"
+    ]
+   ],
+   "button": "FOLGEN",
+   "sub": "Schimmelberater aus Hamburg",
+   "say": "Mehr Schimmel-Tipps? Dann folg mir.",
+   "clips": [
+    {
+     "id": 259050,
+     "x": 0.35,
+     "ss": 0
+    }
+   ]
+  }
+ ],
+ "caption": "Beschlagene Scheiben sind erst mal kein Drama. Stehen lassen solltest du das Wasser trotzdem nicht. 💧\nEin Tuch auf der Fensterbank, morgens einmal drüber, danach durchlüften. Dauert keine Minute und rettet dir die Dichtung.\nKommt es jeden Tag wieder, schau auf Luftfeuchte und Temperatur.\nWie sieht's bei dir morgens aus? 👇",
+ "hashtags": [
+  "#schimmel",
+  "#schimmelvermeiden",
+  "#richtiglüften",
+  "#raumklima",
+  "#wohnungstipps",
+  "#mietwohnung",
+  "#hamburg",
+  "#luftfeuchtigkeit",
+  "#fenster",
+  "#kondenswasser",
+  "#fyp"
+ ],
+ "facts": [
+  "UBA: Tauwasser an Fenstern zeitnah entfernen; regelmäßiges Tauwasser ist ein Hinweis auf zu hohe Raumluftfeuchte oder zu kalte Flächen."
+ ]
+}

@@ -1,0 +1,29 @@
+# Schlüssel und Zugangsdaten
+.env
+.env.*
+*.key
+*.pem
+
+# Stimmaufnahmen (Klon-Stimme) gehören nicht in ein öffentliches Repo
+*.mp3
+*.wav
+
+# Fertige Filme, Zwischenstände und Clips: entstehen beim Bauen neu bzw. liegen im Drive
+*.mp4
+*.zip
+clips/
+thumbs/
+ablage/
+out/
+woche/*/film/
+woche/*/log
+*.log
+*.png
+*.jpg
+*_film_spec.json
+
+# Auszug aus dem Publer-Konto
+publer_vorher.json
+
+__pycache__/
+*.pyc

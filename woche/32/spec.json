@@ -1,0 +1,136 @@
+{
+ "slug": "32_luftentfeuchter",
+ "title": "Reel #32 – Luftentfeuchter",
+ "date": "Fr 08.01.2027",
+ "when": "2027-01-08T18:00",
+ "series": "schimmel",
+ "number": 23,
+ "scenes": [
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "LUFTENTFEUCHTER",
+     "ink"
+    ],
+    [
+     "KAUFEN?",
+     "accent"
+    ]
+   ],
+   "say": "Luftentfeuchter kaufen, und der Schimmel ist weg?",
+   "clips": [
+    {
+     "id": 259050,
+     "x": 0.35,
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "HOLT WASSER",
+     "ink"
+    ],
+    [
+     "ABER NICHT DEN GRUND",
+     "accent"
+    ]
+   ],
+   "say": "So ein Gerät holt Wasser aus der Luft, das stimmt. Aber warum es feucht ist, ändert es nicht. Und Strom frisst es jeden Tag.",
+   "clips": [
+    {
+     "id": 81173,
+     "x": 0.45,
+     "ss": 0
+    },
+    {
+     "id": 189189,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "warum"
+    },
+    {
+     "id": 3816,
+     "x": 0.25,
+     "ss": 0,
+     "cue": "Strom"
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "GUT NACH",
+     "ink"
+    ],
+    [
+     "WASSERSCHADEN",
+     "accent"
+    ]
+   ],
+   "say": "Nach einem Wasserschaden ist er Gold wert. Als Dauerlösung nicht. Da gehört erst mal geklärt, wo die Feuchte herkommt.",
+   "clips": [
+    {
+     "id": 257093,
+     "x": 0.55,
+     "ss": 0
+    },
+    {
+     "id": 27022,
+     "x": 0.4,
+     "ss": 0,
+     "cue": "Dauerlösung"
+    },
+    {
+     "id": 23219,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "geklärt"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    [
+     "MEHR",
+     "ink"
+    ],
+    [
+     "SCHIMMEL-TIPPS?",
+     "accent"
+    ]
+   ],
+   "button": "FOLGEN",
+   "sub": "Schimmelberater aus Hamburg",
+   "say": "Mehr Schimmel-Tipps? Dann folg mir.",
+   "clips": [
+    {
+     "id": 86867,
+     "x": 0.5,
+     "ss": 0
+    }
+   ]
+  }
+ ],
+ "caption": "Werde ich oft gefragt: Lohnt sich ein Luftentfeuchter? 🤔\nZum Trocknen nach einem Wasserschaden auf jeden Fall. Im normalen Wohnraum doktert er nur am Symptom herum. Steht die Luft trotz Heizen und Lüften ständig über 60 Prozent, muss jemand nach der Ursache schauen.\nHast du einen im Einsatz? 👇",
+ "hashtags": [
+  "#schimmel",
+  "#schimmelvermeiden",
+  "#richtiglüften",
+  "#raumklima",
+  "#wohnungstipps",
+  "#mietwohnung",
+  "#hamburg",
+  "#luftfeuchtigkeit",
+  "#luftentfeuchter",
+  "#fyp"
+ ],
+ "facts": [
+  "UBA: Luftentfeuchter sind eine Übergangslösung bzw. Hilfe bei technischer Trocknung, keine dauerhafte Ursachenbeseitigung."
+ ]
+}

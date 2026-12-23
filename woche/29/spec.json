@@ -1,0 +1,130 @@
+{
+ "slug": "29_heizung_nicht_aus",
+ "title": "Reel #29 – Heizung aus?",
+ "date": "Di 05.01.2027",
+ "when": "2027-01-05T18:00",
+ "series": "schimmel",
+ "number": 20,
+ "scenes": [
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "HEIZUNG AUS",
+     "ink"
+    ],
+    [
+     "SPART GELD?",
+     "accent"
+    ]
+   ],
+   "say": "Du gehst zur Arbeit und drehst die Heizung ganz ab?",
+   "clips": [
+    {
+     "id": 112514,
+     "x": 0.75,
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "WÄNDE KÜHLEN AUS",
+     "ink"
+    ],
+    [
+     "FEUCHTE BLEIBT",
+     "accent"
+    ]
+   ],
+   "say": "Dann kühlen über den Tag die Wände aus. Abends kochst und duschst du, und die Feuchtigkeit setzt sich auf die kalten Flächen. Da hat der Schimmel leichtes Spiel.",
+   "clips": [
+    {
+     "id": 2502,
+     "x": 0.5,
+     "ss": 0
+    },
+    {
+     "id": 33256,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "kochst"
+    },
+    {
+     "id": 23219,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "setzt"
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "RUNTER JA",
+     "ink"
+    ],
+    [
+     "AUS NEIN",
+     "accent"
+    ]
+   ],
+   "say": "Runterdrehen ist in Ordnung, ganz aus nicht. Etwa siebzehn Grad sollten es bleiben, auch in Räumen, die du kaum nutzt.",
+   "clips": [
+    {
+     "id": 42014,
+     "x": 0.5,
+     "ss": 0
+    },
+    {
+     "id": 135165,
+     "x": 0.6,
+     "ss": 0,
+     "cue": "Räumen"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    [
+     "MEHR",
+     "ink"
+    ],
+    [
+     "SCHIMMEL-TIPPS?",
+     "accent"
+    ]
+   ],
+   "button": "FOLGEN",
+   "sub": "Schimmelberater aus Hamburg",
+   "say": "Mehr Schimmel-Tipps? Dann folg mir.",
+   "clips": [
+    {
+     "id": 154140,
+     "x": 0.0,
+     "ss": 0
+    }
+   ]
+  }
+ ],
+ "caption": "Sparen will jeder, ich auch. Aber die Heizung den ganzen Tag auszumachen, ist im Winter die falsche Ecke. 🌡️\nKalte Wände brauchen lange, bis sie wieder warm sind, und in der Zeit schlägt sich die Feuchte darauf nieder.\nRunterdrehen ja, abdrehen nein. Um die 17 Grad sollten bleiben.\nWie machst du's, wenn du aus dem Haus gehst? 👇",
+ "hashtags": [
+  "#schimmel",
+  "#schimmelvermeiden",
+  "#richtiglüften",
+  "#raumklima",
+  "#wohnungstipps",
+  "#mietwohnung",
+  "#hamburg",
+  "#luftfeuchtigkeit",
+  "#energiesparen",
+  "#fyp"
+ ],
+ "facts": [
+  "UBA: Räume nicht auskühlen lassen, bei Abwesenheit absenken statt abschalten; Richtwert ca. 16 bis 18 °C."
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "slug": "25_stosslueften_vorsatz",
+ "title": "Reel #25 – Fünf Minuten",
+ "date": "Fr 01.01.2027",
+ "when": "2027-01-01T18:00",
+ "series": "schimmel",
+ "number": 16,
+ "scenes": [
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "DER BESTE VORSATZ",
+     "ink"
+    ],
+    [
+     "FÜNF MINUTEN",
+     "accent"
+    ]
+   ],
+   "say": "Ein Vorsatz fürs neue Jahr, der nur fünf Minuten dauert.",
+   "clips": [
+    {
+     "id": 134017,
+     "x": 0.5,
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "FENSTER",
+     "ink"
+    ],
+    [
+     "GANZ AUF",
+     "accent"
+    ]
+   ],
+   "say": "Fenster ganz auf, am besten gegenüber auch eins, und Durchzug machen. Nach fünf Minuten ist die feuchte Luft draußen, und die Wände sind noch warm.",
+   "clips": [
+    {
+     "id": 1000,
+     "x": 0.85,
+     "ss": 0
+    },
+    {
+     "id": 122354,
+     "x": 0.6,
+     "ss": 0,
+     "cue": "Durchzug"
+    },
+    {
+     "id": 2502,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "Nach"
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "MORGENS",
+     "ink"
+    ],
+    [
+     "UND ABENDS",
+     "accent"
+    ]
+   ],
+   "say": "Mach das morgens und abends. Und während du lüftest, dreh die Heizung kurz runter.",
+   "clips": [
+    {
+     "id": 21223,
+     "x": 0.68,
+     "ss": 0
+    },
+    {
+     "id": 42014,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "dreh"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    [
+     "MEHR",
+     "ink"
+    ],
+    [
+     "SCHIMMEL-TIPPS?",
+     "accent"
+    ]
+   ],
+   "button": "FOLGEN",
+   "sub": "Schimmelberater aus Hamburg",
+   "say": "Mehr Schimmel-Tipps? Dann folg mir.",
+   "clips": [
+    {
+     "id": 86867,
+     "x": 0.5,
+     "ss": 0
+    }
+   ]
+  }
+ ],
+ "caption": "Frohes neues Jahr! 🎆\nMein Vorschlag für einen Vorsatz, den man wirklich durchhält: morgens und abends fünf Minuten Durchzug.\nDie Luft ist schnell getauscht, Wände und Möbel bleiben warm. Darum wird es danach auch fix wieder gemütlich.\nWer macht mit? 👇",
+ "hashtags": [
+  "#schimmel",
+  "#schimmelvermeiden",
+  "#richtiglüften",
+  "#raumklima",
+  "#wohnungstipps",
+  "#mietwohnung",
+  "#hamburg",
+  "#luftfeuchtigkeit",
+  "#neujahr",
+  "#stoßlüften",
+  "#fyp"
+ ],
+ "facts": [
+  "UBA: im Winter reichen bei weit geöffnetem Fenster etwa 5 Minuten, Querlüften ist am wirksamsten; Heizkörper beim Lüften zudrehen."
+ ]
+}

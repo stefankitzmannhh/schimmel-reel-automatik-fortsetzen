@@ -1,0 +1,151 @@
+{
+ "slug": "16_heizkoerper_zugestellt",
+ "title": "Reel #16 – Dein Sofa",
+ "date": "Mo 28.12.2026",
+ "when": "2026-12-22T18:00",
+ "series": "schimmel",
+ "number": 12,
+ "scenes": [
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "DEIN SOFA",
+     "ink"
+    ],
+    [
+     "KLAUT DIE WÄRME",
+     "accent"
+    ]
+   ],
+   "emoji": "🛋️",
+   "say": "Dein Sofa steht vor der Heizung? Dann klaut es die Wärme.",
+   "q": "radiator living room",
+   "clips": [
+    {
+     "id": 124252,
+     "x": 0.35,
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": [
+    [
+     "WAS",
+     "ink"
+    ],
+    [
+     "PASSIERT",
+     "accent"
+    ]
+   ],
+   "items": [
+    {
+     "text": "Warme Luft kommt nicht in den Raum",
+     "cue": "Luft"
+    },
+    {
+     "text": "Außenwände bleiben kalt",
+     "cue": "Wände"
+    },
+    {
+     "text": "Dort schlägt sich Feuchte nieder",
+     "cue": "Feuchte"
+    }
+   ],
+   "say": "Die warme Luft staut sich hinterm Möbel und kommt nicht in den Raum. Die Außenwände bleiben kalt, und genau dort schlägt sich die Feuchte nieder.",
+   "q": "sofa living room",
+   "clips": [
+    {
+     "id": 135165,
+     "x": 0.6,
+     "ss": 0
+    },
+    {
+     "id": 2502,
+     "x": 0.5,
+     "cue": "Außenwände",
+     "ss": 0
+    },
+    {
+     "id": 23219,
+     "x": 0.5,
+     "cue": "schlägt",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "HEIZKÖRPER",
+     "ink"
+    ],
+    [
+     "FREI LASSEN",
+     "accent"
+    ]
+   ],
+   "emoji": "🔥",
+   "say": "Also: Heizkörper frei lassen, keine langen Gardinen davor und nichts zum Trocknen drauflegen.",
+   "q": "radiator heating",
+   "clips": [
+    {
+     "id": 42014,
+     "x": 0.5,
+     "ss": 0
+    },
+    {
+     "id": 122354,
+     "x": 0.6,
+     "cue": "Gardinen",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    [
+     "MEHR",
+     "ink"
+    ],
+    [
+     "SCHIMMEL-TIPPS?",
+     "accent"
+    ]
+   ],
+   "button": "FOLGEN",
+   "sub": "Schimmelberater aus Hamburg",
+   "say": "Mehr Schimmel-Tipps? Dann folg mir.",
+   "q": "cozy living room",
+   "clips": [
+    {
+     "id": 112514,
+     "x": 0.8,
+     "ss": 0
+    }
+   ]
+  }
+ ],
+ "caption": "Sofa, Schrank oder lange Gardinen vor dem Heizkörper – sieht gemütlich aus, kostet aber Wärme. 🛋️\nDie warme Luft staut sich, der Raum und vor allem die Außenwände bleiben kühler. Und an kalten Wänden schlägt sich Feuchte nieder.\nHeizkörper frei lassen, dann klappt's auch mit dem Raumklima.\nWas steht bei dir vor der Heizung? 👇",
+ "hashtags": [
+  "#schimmel",
+  "#schimmelvermeiden",
+  "#heizen",
+  "#heizkosten",
+  "#richtiglüften",
+  "#raumklima",
+  "#wohnungstipps",
+  "#mietwohnung",
+  "#hamburg",
+  "#luftfeuchtigkeit",
+  "#fyp"
+ ],
+ "facts": [
+  "UBA-Schimmelleitfaden: Heizkörper nicht durch Möbel oder Vorhänge verdecken, damit die Wärme sich im Raum verteilt."
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "slug": "20_pflanzen_aquarium",
+ "title": "Reel #20 – Dein Urwald",
+ "date": "Mi 30.12.2026",
+ "when": "2026-12-26T18:00",
+ "series": "schimmel",
+ "number": 14,
+ "scenes": [
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "DEIN URWALD",
+     "ink"
+    ],
+    [
+     "IM WOHNZIMMER",
+     "accent"
+    ]
+   ],
+   "emoji": "🪴",
+   "say": "Viele Zimmerpflanzen sind schön. Aber sie bringen Feuchtigkeit in die Luft.",
+   "q": "houseplants living room",
+   "clips": [
+    {
+     "id": 136871,
+     "x": 0.5,
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": [
+    [
+     "DARAUF",
+     "ink"
+    ],
+    [
+     "ACHTEN",
+     "accent"
+    ]
+   ],
+   "items": [
+    {
+     "text": "Gießwasser verdunstet in den Raum",
+     "cue": "Gießwasser"
+    },
+    {
+     "text": "Keine Staunässe im Untersetzer",
+     "cue": "Untersetzer"
+    },
+    {
+     "text": "Aquarium abdecken",
+     "cue": "Aquarium"
+    }
+   ],
+   "say": "Fast alles Gießwasser landet über kurz oder lang in der Raumluft. Lass kein Wasser im Untersetzer stehen, und deck dein Aquarium ab. Im Schlafzimmer lieber nur wenige Pflanzen.",
+   "q": "watering plants",
+   "clips": [
+    {
+     "id": 5635,
+     "x": 0.45,
+     "ss": 0
+    },
+    {
+     "id": 151846,
+     "x": 0.5,
+     "cue": "Untersetzer",
+     "ss": 0
+    },
+    {
+     "id": 85674,
+     "x": 0.5,
+     "cue": "Aquarium",
+     "ss": 0
+    },
+    {
+     "id": 151297,
+     "x": 0.5,
+     "cue": "Schlafzimmer",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    [
+     "MEHR",
+     "ink"
+    ],
+    [
+     "SCHIMMEL-TIPPS?",
+     "accent"
+    ]
+   ],
+   "button": "FOLGEN",
+   "sub": "Schimmelberater aus Hamburg",
+   "say": "Mehr Schimmel-Tipps? Dann folg mir.",
+   "q": "aquarium",
+   "clips": [
+    {
+     "id": 76263,
+     "x": 0.7,
+     "ss": 0
+    }
+   ]
+  }
+ ],
+ "caption": "Pflanzen machen gute Laune – und feuchte Luft. 🪴\nDas Gießwasser verdunstet nach und nach in den Raum, ein offenes Aquarium sowieso.\nKein Wasser im Untersetzer stehen lassen, Aquarium abdecken und im Schlafzimmer nicht übertreiben.\nWie viele Pflanzen hast du? 👇",
+ "hashtags": [
+  "#schimmel",
+  "#schimmelvermeiden",
+  "#zimmerpflanzen",
+  "#aquarium",
+  "#richtiglüften",
+  "#raumklima",
+  "#wohnungstipps",
+  "#mietwohnung",
+  "#hamburg",
+  "#luftfeuchtigkeit",
+  "#fyp"
+ ],
+ "facts": [
+  "UBA-Schimmelleitfaden: Zimmerpflanzen und Aquarien sind Feuchtequellen; Aquarien abdecken."
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "slug": "36_schwarzer_schimmel",
+ "title": "Reel #36 – Schwarzer Schimmel",
+ "date": "Di 12.01.2027",
+ "when": "2027-01-12T18:00",
+ "series": "schimmel",
+ "number": 27,
+ "scenes": [
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "SCHWARZ",
+     "ink"
+    ],
+    [
+     "GLEICH GIFTIG?",
+     "accent"
+    ]
+   ],
+   "say": "Schwarzer Schimmel ist der giftige, und weißer ist harmlos? Stimmt so nicht.",
+   "clips": [
+    {
+     "id": 23769,
+     "x": 0.2,
+     "ss": 0
+    },
+    {
+     "id": 42166,
+     "x": 0.55,
+     "ss": 0,
+     "cue": "weißer"
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "FARBE",
+     "ink"
+    ],
+    [
+     "SAGT NICHTS",
+     "accent"
+    ]
+   ],
+   "say": "An der Farbe erkennst du nicht, welche Art das ist. Das kann nur ein Labor. Und für dich ändert es erst mal gar nichts.",
+   "clips": [
+    {
+     "id": 262188,
+     "x": 0.5,
+     "ss": 0
+    },
+    {
+     "id": 197486,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "Labor"
+    },
+    {
+     "id": 209147,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "dich"
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "WEG MUSS",
+     "ink"
+    ],
+    [
+     "JEDER",
+     "accent"
+    ]
+   ],
+   "say": "Weg muss er immer, ob schwarz, grün oder weiß. Wichtiger ist, wie groß die Stelle ist und wo die Feuchte herkommt.",
+   "clips": [
+    {
+     "id": 85081,
+     "x": 0.5,
+     "ss": 0
+    },
+    {
+     "id": 23219,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "Wichtiger"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    [
+     "MEHR",
+     "ink"
+    ],
+    [
+     "SCHIMMEL-TIPPS?",
+     "accent"
+    ]
+   ],
+   "button": "FOLGEN",
+   "sub": "Schimmelberater aus Hamburg",
+   "say": "Mehr Schimmel-Tipps? Dann folg mir.",
+   "clips": [
+    {
+     "id": 259050,
+     "x": 0.35,
+     "ss": 0
+    }
+   ]
+  }
+ ],
+ "caption": "Schwarz gleich giftig, das hält sich hartnäckig. ⚫\nEs gibt viele dunkle Schimmelarten, und mit bloßem Auge kann sie keiner auseinanderhalten. Ich auch nicht. Den Testkasten aus dem Baumarkt kannst du dir sparen, wenn du den Fleck schon siehst. Steck das Geld lieber in die Ursachensuche.\nWelche Farbe hatte deiner? 👇",
+ "hashtags": [
+  "#schimmel",
+  "#schimmelvermeiden",
+  "#richtiglüften",
+  "#raumklima",
+  "#wohnungstipps",
+  "#mietwohnung",
+  "#hamburg",
+  "#luftfeuchtigkeit",
+  "#schwarzerschimmel",
+  "#mythos",
+  "#fyp"
+ ],
+ "facts": [
+  "UBA: Bei sichtbarem Befall ist eine Artbestimmung in der Regel nicht nötig; entscheidend sind Ausmaß und Ursache."
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "slug": "38_zwoelf_komma_sechs",
+ "title": "Reel #38 – 12,6 Grad",
+ "date": "Do 14.01.2027",
+ "when": "2027-01-14T18:00",
+ "series": "schimmel",
+ "number": 29,
+ "scenes": [
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "DIESE ZAHL",
+     "ink"
+    ],
+    [
+     "12,6 GRAD",
+     "accent"
+    ]
+   ],
+   "say": "Zwölf Komma sechs Grad. Die Zahl solltest du dir merken.",
+   "clips": [
+    {
+     "id": 71710,
+     "x": 0.3,
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "KÄLTER ALS DAS",
+     "ink"
+    ],
+    [
+     "WIRD ES KRITISCH",
+     "accent"
+    ]
+   ],
+   "say": "So warm sollte deine Wand auch in der kältesten Ecke mindestens sein. Bei zwanzig Grad im Zimmer und fünfzig Prozent Luftfeuchte wird es darunter kritisch.",
+   "clips": [
+    {
+     "id": 209147,
+     "x": 0.5,
+     "ss": 0
+    },
+    {
+     "id": 259050,
+     "x": 0.35,
+     "ss": 0,
+     "cue": "zwanzig"
+    },
+    {
+     "id": 23219,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "Luftfeuchte"
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "EINFACH",
+     "ink"
+    ],
+    [
+     "NACHMESSEN",
+     "accent"
+    ]
+   ],
+   "say": "Messen kannst du das mit einem Infrarot-Thermometer aus dem Baumarkt. Geh morgens ran, vor dem Heizen, und miss die Zimmerecken an der Außenwand.",
+   "clips": [
+    {
+     "id": 112514,
+     "x": 0.75,
+     "ss": 0
+    },
+    {
+     "id": 21223,
+     "x": 0.68,
+     "ss": 0,
+     "cue": "morgens"
+    },
+    {
+     "id": 209147,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "Zimmerecken"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    [
+     "MEHR",
+     "ink"
+    ],
+    [
+     "SCHIMMEL-TIPPS?",
+     "accent"
+    ]
+   ],
+   "button": "FOLGEN",
+   "sub": "Schimmelberater aus Hamburg",
+   "say": "Mehr Schimmel-Tipps? Dann folg mir.",
+   "clips": [
+    {
+     "id": 86867,
+     "x": 0.5,
+     "ss": 0
+    }
+   ]
+  }
+ ],
+ "caption": "12,6 Grad: Mit dieser Zahl arbeite ich ständig. 🌡️\nWird die Wand kälter, steigt die Feuchte direkt an der Oberfläche auf über 80 Prozent. Das reicht dem Schimmel schon, nass muss die Wand dafür gar nicht sein.\nMiss mal deine kälteste Ecke und schreib mir den Wert. 👇",
+ "hashtags": [
+  "#schimmel",
+  "#schimmelvermeiden",
+  "#richtiglüften",
+  "#raumklima",
+  "#wohnungstipps",
+  "#mietwohnung",
+  "#hamburg",
+  "#luftfeuchtigkeit",
+  "#wärmebrücke",
+  "#bauphysik",
+  "#fyp"
+ ],
+ "facts": [
+  "DIN 4108-2: fRsi ≥ 0,70 bzw. Oberflächentemperatur ≥ 12,6 °C bei 20 °C innen, 50 % r. F. und -5 °C außen; Kriterium 80 % r. F. an der Oberfläche."
+ ]
+}

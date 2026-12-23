@@ -1,0 +1,58 @@
+{
+ "letzte_nummer": 21,
+ "schimmel_nr": 14,
+ "sicherheit_nr": 7,
+ "naechster_tag": "2026-12-28",
+ "naechste_reihe": "schimmel",
+ "fertig": [
+  "01 Kippfenster",
+  "02 Stuhl statt Leiter",
+  "03 Schrank an der Außenwand",
+  "04 Adventskranz",
+  "05 Wäsche trocknen",
+  "06 Steckdosenleisten",
+  "07 Schlafzimmer kalt",
+  "08 Rauchmelder",
+  "09 Hygrometer richtig aufstellen",
+  "10 Reiniger nie mischen",
+  "11 Muffiger Geruch ohne Flecken",
+  "12 Lichterketten draußen",
+  "13 Nach dem Duschen",
+  "14 Rückenschonend tragen",
+  "15 Essig-Mythos",
+  "16 Heizkörper zugestellt",
+  "17 Weihnachtsessen kochen",
+  "18 Besuch/Feuchte",
+  "19 Vermieter informieren",
+  "20 Pflanzen/Aquarium",
+  "21 Schimmel selbst entfernen"
+ ],
+ "fremde_reels_in_publer_nicht_wiederholen": [
+  "Bahn/Schlafzimmer schwitzt",
+  "5 Schimmel-Mythen",
+  "Dunstabzugshaube",
+  "60-Sekunden-Schimmel-Check",
+  "Schwarze Silikonfuge",
+  "Miete-Mythos bei Schimmel",
+  "Anti-Schimmel-Farbe (14.12.)",
+  "Ecke schwarz Hamburger Winter (16.12.)",
+  "Neue Fenster Altbau (18.12.)"
+ ],
+ "modus": "nur Schimmel, echte Filme (Pexels), keine Sicherheit, keine Malertipps – seit 13.12.",
+ "geloescht_in_publer": [
+  "08 Rauchmelder",
+  "10 Reiniger",
+  "12 Lichterketten",
+  "14 Rückenschonend tragen"
+ ],
+ "offene_tage": [
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25",
+  "2026-12-26",
+  "2026-12-27"
+ ],
+ "woche_21_27": "Specs + Stimme fertig (15–21), Bildspur fehlt: kein PIXABAY_KEY. Danach: pixabay_film.py <spec> und post_reel.py."
+}

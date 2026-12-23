@@ -1,0 +1,137 @@
+{
+ "slug": "31_chlorreiniger",
+ "title": "Reel #31 – Chlor gegen Schimmel",
+ "date": "Do 07.01.2027",
+ "when": "2027-01-07T18:00",
+ "series": "schimmel",
+ "number": 22,
+ "scenes": [
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "CHLOR",
+     "ink"
+    ],
+    [
+     "GEGEN SCHIMMEL?",
+     "accent"
+    ]
+   ],
+   "say": "Chlorspray drauf, Fleck weg, Problem gelöst? Schön wär's.",
+   "clips": [
+    {
+     "id": 35778,
+     "x": 0.05,
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "NUR GEBLEICHT",
+     "ink"
+    ],
+    [
+     "NICHT GELÖST",
+     "accent"
+    ]
+   ],
+   "say": "Das Chlor bleicht den Schimmel vor allem aus. Du siehst ihn nicht mehr, aber die Wand ist immer noch feucht. Dazu reizen die Dämpfe Augen und Atemwege.",
+   "clips": [
+    {
+     "id": 85083,
+     "x": 0.6,
+     "ss": 0
+    },
+    {
+     "id": 209147,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "Wand"
+    },
+    {
+     "id": 61296,
+     "x": 0.55,
+     "ss": 0,
+     "cue": "Dämpfe"
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "BESSER",
+     "ink"
+    ],
+    [
+     "ACHTZIG PROZENT",
+     "accent"
+    ]
+   ],
+   "say": "Für kleine Stellen nimm achtzigprozentigen Alkohol, bei offenem Fenster und ohne offene Flamme. Und such die Ursache, sonst kommt er wieder.",
+   "clips": [
+    {
+     "id": 37187,
+     "x": 0.9,
+     "ss": 0
+    },
+    {
+     "id": 1000,
+     "x": 0.85,
+     "ss": 0,
+     "cue": "offenem"
+    },
+    {
+     "id": 23219,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "Ursache"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    [
+     "MEHR",
+     "ink"
+    ],
+    [
+     "SCHIMMEL-TIPPS?",
+     "accent"
+    ]
+   ],
+   "button": "FOLGEN",
+   "sub": "Schimmelberater aus Hamburg",
+   "say": "Mehr Schimmel-Tipps? Dann folg mir.",
+   "clips": [
+    {
+     "id": 259050,
+     "x": 0.35,
+     "ss": 0
+    }
+   ]
+  }
+ ],
+ "caption": "Der Fleck ist weg, das Problem ist noch da. 🧴\nChlorhaltige Sprays gehören für mich nicht in Wohn- und Schlafräume. Die Dämpfe reizen, und die feuchte Wand trocknet davon auch nicht.\nKleine Stelle: 80-prozentiger Alkohol, Handschuhe, Fenster auf, keine Zigarette und keine Kerze in der Nähe.\nWas hast du bisher genommen? 👇",
+ "hashtags": [
+  "#schimmel",
+  "#schimmelvermeiden",
+  "#richtiglüften",
+  "#raumklima",
+  "#wohnungstipps",
+  "#mietwohnung",
+  "#hamburg",
+  "#luftfeuchtigkeit",
+  "#schimmelentfernen",
+  "#chlor",
+  "#fyp"
+ ],
+ "facts": [
+  "UBA: chlorhaltige Mittel werden für Wohnräume wegen gesundheitlicher Belastung nicht empfohlen; Alkohol ist brennbar, daher nur kleine Flächen, lüften, keine Zündquellen."
+ ]
+}

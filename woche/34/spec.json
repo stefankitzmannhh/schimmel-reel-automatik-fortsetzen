@@ -1,0 +1,137 @@
+{
+ "slug": "34_wasserschaden_schnell",
+ "title": "Reel #34 – Wasserschaden",
+ "date": "So 10.01.2027",
+ "when": "2027-01-10T18:00",
+ "series": "schimmel",
+ "number": 25,
+ "scenes": [
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "WASSERSCHADEN?",
+     "ink"
+    ],
+    [
+     "DIE UHR LÄUFT",
+     "accent"
+    ]
+   ],
+   "say": "Wasser in der Wohnung? Dann läuft die Uhr.",
+   "clips": [
+    {
+     "id": 9517,
+     "x": 0.35,
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "SCHON NACH TAGEN",
+     "ink"
+    ],
+    [
+     "KANN ES LOSGEHEN",
+     "accent"
+    ]
+   ],
+   "say": "Schimmel braucht nur ein paar Tage Feuchtigkeit, dann geht es los. Unter dem Boden und hinter der Fußleiste siehst du davon erst mal nichts.",
+   "clips": [
+    {
+     "id": 23769,
+     "x": 0.2,
+     "ss": 0
+    },
+    {
+     "id": 27022,
+     "x": 0.4,
+     "ss": 0,
+     "cue": "Boden"
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "WASSER STOPPEN",
+     "ink"
+    ],
+    [
+     "SOFORT MELDEN",
+     "accent"
+    ]
+   ],
+   "say": "Wasser abdrehen, aufwischen, Fotos machen. Dann sofort Vermieter und Versicherung anrufen. Und lass messen, ob der Boden wirklich trocken ist.",
+   "clips": [
+    {
+     "id": 34822,
+     "x": 0.6,
+     "ss": 0
+    },
+    {
+     "id": 38084,
+     "x": 0.55,
+     "ss": 0,
+     "cue": "Fotos"
+    },
+    {
+     "id": 227112,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "Vermieter"
+    },
+    {
+     "id": 27022,
+     "x": 0.4,
+     "ss": 0,
+     "cue": "messen"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    [
+     "MEHR",
+     "ink"
+    ],
+    [
+     "SCHIMMEL-TIPPS?",
+     "accent"
+    ]
+   ],
+   "button": "FOLGEN",
+   "sub": "Schimmelberater aus Hamburg",
+   "say": "Mehr Schimmel-Tipps? Dann folg mir.",
+   "clips": [
+    {
+     "id": 259050,
+     "x": 0.35,
+     "ss": 0
+    }
+   ]
+  }
+ ],
+ "caption": "Oben trocken heißt noch lange nicht unten trocken. 💦\nNach einem Wasserschaden sitzt die Nässe oft in der Dämmschicht unter dem Estrich. Das sieht man nicht, das muss man messen. Darum gleich melden und nicht erst abwarten, ob es von allein weggeht.\nWeißt du, wo dein Absperrhahn sitzt? 👇",
+ "hashtags": [
+  "#schimmel",
+  "#schimmelvermeiden",
+  "#richtiglüften",
+  "#raumklima",
+  "#wohnungstipps",
+  "#mietwohnung",
+  "#hamburg",
+  "#luftfeuchtigkeit",
+  "#wasserschaden",
+  "#versicherung",
+  "#fyp"
+ ],
+ "facts": [
+  "UBA: Feuchteschäden zügig trocknen, Schimmelwachstum ist bereits nach wenigen Tagen möglich; Fußbodenaufbau auf Feuchte prüfen."
+ ]
+}

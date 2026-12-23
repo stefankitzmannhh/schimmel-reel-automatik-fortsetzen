@@ -1,0 +1,131 @@
+{
+ "slug": "33_bad_ohne_fenster",
+ "title": "Reel #33 – Bad ohne Fenster",
+ "date": "Sa 09.01.2027",
+ "when": "2027-01-09T18:00",
+ "series": "schimmel",
+ "number": 24,
+ "scenes": [
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "BAD OHNE FENSTER",
+     "ink"
+    ],
+    [
+     "UND JETZT?",
+     "accent"
+    ]
+   ],
+   "say": "Dein Bad hat kein Fenster? Dann hängt alles am Lüfter.",
+   "clips": [
+    {
+     "id": 1958,
+     "x": 0.95,
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "LÜFTER",
+     "ink"
+    ],
+    [
+     "NACHLAUFEN LASSEN",
+     "accent"
+    ]
+   ],
+   "say": "Lass ihn nach dem Duschen noch mindestens eine halbe Stunde laufen. Und unter der Tür muss Luft nachströmen können, sonst zieht er nichts raus.",
+   "clips": [
+    {
+     "id": 133872,
+     "x": 0.5,
+     "ss": 0
+    },
+    {
+     "id": 11285,
+     "x": 0.6,
+     "ss": 7.7,
+     "cue": "Tür"
+    },
+    {
+     "id": 133872,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "sonst"
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "PAPIER-TEST",
+     "ink"
+    ],
+    [
+     "HÄLT ES?",
+     "accent"
+    ]
+   ],
+   "say": "Halt mal ein Blatt Klopapier dran. Bleibt es hängen, zieht er. Fällt es runter, ist meistens der Filter dicht.",
+   "clips": [
+    {
+     "id": 34344,
+     "x": 0.45,
+     "ss": 0
+    },
+    {
+     "id": 133872,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "zieht"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    [
+     "MEHR",
+     "ink"
+    ],
+    [
+     "SCHIMMEL-TIPPS?",
+     "accent"
+    ]
+   ],
+   "button": "FOLGEN",
+   "sub": "Schimmelberater aus Hamburg",
+   "say": "Mehr Schimmel-Tipps? Dann folg mir.",
+   "clips": [
+    {
+     "id": 86867,
+     "x": 0.5,
+     "ss": 0
+    }
+   ]
+  }
+ ],
+ "caption": "Kleiner Test für alle mit innenliegendem Bad: ein Blatt Klopapier an den Lüfter halten. 🧻\nBleibt es hängen, ist gut. Fällt es runter, schau nach dem Filter. Der sitzt oft voller Staub. Ist er sauber und es zieht trotzdem nicht, sag deinem Vermieter Bescheid.\nHat dein Lüfter bestanden? 👇",
+ "hashtags": [
+  "#schimmel",
+  "#schimmelvermeiden",
+  "#richtiglüften",
+  "#raumklima",
+  "#wohnungstipps",
+  "#mietwohnung",
+  "#hamburg",
+  "#luftfeuchtigkeit",
+  "#badezimmer",
+  "#lüfter",
+  "#fyp"
+ ],
+ "facts": [
+  "Innenliegende Bäder brauchen eine funktionierende Abluft und Nachströmöffnung (Türspalt/Gitter), vgl. DIN 18017-3; Filter regelmäßig reinigen oder tauschen."
+ ]
+}

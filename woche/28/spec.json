@@ -1,0 +1,131 @@
+{
+ "slug": "28_lueften_bei_regen",
+ "title": "Reel #28 – Lüften bei Regen",
+ "date": "Mo 04.01.2027",
+ "when": "2027-01-04T18:00",
+ "series": "schimmel",
+ "number": 19,
+ "scenes": [
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "ES REGNET",
+     "ink"
+    ],
+    [
+     "TROTZDEM LÜFTEN?",
+     "accent"
+    ]
+   ],
+   "say": "Es regnet. Lüften bringt dann doch nichts, oder?",
+   "clips": [
+    {
+     "id": 86746,
+     "x": 0.5,
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "KALTE LUFT",
+     "ink"
+    ],
+    [
+     "IST TROCKENER",
+     "accent"
+    ]
+   ],
+   "say": "Doch. Kalte Luft enthält viel weniger Wasser als warme, auch wenn es draußen schüttet. Wird sie bei dir im Zimmer warm, ist sie richtig trocken und nimmt Feuchte auf.",
+   "clips": [
+    {
+     "id": 71710,
+     "x": 0.3,
+     "ss": 0
+    },
+    {
+     "id": 86625,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "schüttet"
+    },
+    {
+     "id": 259050,
+     "x": 0.35,
+     "ss": 0,
+     "cue": "Zimmer"
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "IM WINTER",
+     "ink"
+    ],
+    [
+     "GEHT IMMER",
+     "accent"
+    ]
+   ],
+   "say": "Also im Winter auch bei Hamburger Schietwetter fünf Minuten lüften. Nur reinregnen sollte es nicht.",
+   "clips": [
+    {
+     "id": 1000,
+     "x": 0.85,
+     "ss": 0
+    },
+    {
+     "id": 11516,
+     "x": 0.4,
+     "ss": 0,
+     "cue": "reinregnen"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    [
+     "MEHR",
+     "ink"
+    ],
+    [
+     "SCHIMMEL-TIPPS?",
+     "accent"
+    ]
+   ],
+   "button": "FOLGEN",
+   "sub": "Schimmelberater aus Hamburg",
+   "say": "Mehr Schimmel-Tipps? Dann folg mir.",
+   "clips": [
+    {
+     "id": 217105,
+     "x": 0.5,
+     "ss": 0
+    }
+   ]
+  }
+ ],
+ "caption": "Den Satz höre ich ständig: Bei Regen kann ich ja nicht lüften. 🌧️\nKannst du. Fünf Grad kalte Regenluft hat, auf zwanzig Grad erwärmt, nur noch rund 40 Prozent Luftfeuchte. Trockener kriegst du sie kaum.\nIm Winter also ruhig auf das Fenster, auch bei Schietwetter.\nHättest du's gewusst? 👇",
+ "hashtags": [
+  "#schimmel",
+  "#schimmelvermeiden",
+  "#richtiglüften",
+  "#raumklima",
+  "#wohnungstipps",
+  "#mietwohnung",
+  "#hamburg",
+  "#luftfeuchtigkeit",
+  "#regen",
+  "#schietwetter",
+  "#fyp"
+ ],
+ "facts": [
+  "Luft mit 5 °C und 100 % r. F. enthält ca. 6,8 g/m³; auf 20 °C erwärmt (Sättigung ca. 17,3 g/m³) ergibt das knapp 40 % r. F."
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "slug": "24_gruss_zweiter_feiertag",
+ "title": "24_gruss_zweiter_feiertag",
+ "date": "26.12.2026",
+ "series": "gruss",
+ "number": "",
+ "scenes": [
+  {
+   "title": [
+    [
+     "ZWEITER",
+     "ink"
+    ],
+    [
+     "WEIHNACHTSTAG",
+     "accent"
+    ]
+   ],
+   "clips": [
+    {
+     "id": 71710,
+     "x": 0.75,
+     "ss": 0
+    },
+    {
+     "id": 79666,
+     "x": 0,
+     "cue": "Reste",
+     "ss": 0
+    }
+   ],
+   "say": "Zweiter Weihnachtstag. Langsam wird's ruhiger, die Reste stehen im Kühlschrank."
+  },
+  {
+   "title": [
+    [
+     "RUHIGE TAGE",
+     "ink"
+    ],
+    [
+     "ZWISCHEN DEN JAHREN",
+     "accent"
+    ]
+   ],
+   "clips": [
+    {
+     "id": 188778,
+     "x": 0.5,
+     "ss": 0
+    },
+    {
+     "id": 390480,
+     "x": 0.5,
+     "cue": "Füße",
+     "ss": 0
+    },
+    {
+     "id": 27230,
+     "x": 0.4,
+     "cue": "Tee",
+     "ss": 0
+    }
+   ],
+   "say": "Ich wünsch dir ein paar entspannte Tage zwischen den Jahren. Füße hoch, Tee trinken, durchatmen."
+  },
+  {
+   "title": [
+    [
+     "BALD GEHT'S",
+     "ink"
+    ],
+    [
+     "WEITER",
+     "accent"
+    ]
+   ],
+   "clips": [
+    {
+     "id": 218404,
+     "x": 0.65,
+     "ss": 0
+    },
+    {
+     "id": 217105,
+     "x": 0.5,
+     "cue": "Schimmel",
+     "ss": 0
+    },
+    {
+     "id": 211648,
+     "x": 0.55,
+     "cue": "Bis",
+     "ss": 0
+    }
+   ],
+   "say": "Und danach geht's hier weiter mit Tipps rund um Schimmel und ein gesundes Zuhause. Bis bald."
+  }
+ ],
+ "caption": "Zweiter Weihnachtstag 🎅\nDie Reste stehen im Kühlschrank, und ich hab endlich mal die Füße hoch.\nIch wünsch dir ruhige Tage zwischen den Jahren. Danach geht's hier weiter mit Schimmel-Tipps!\nWie verbringst du die Tage? 👇",
+ "hashtags": [
+  "#froheweihnachten",
+  "#weihnachten",
+  "#hamburg",
+  "#moinmoin",
+  "#schimmelberater",
+  "#fyp"
+ ]
+}

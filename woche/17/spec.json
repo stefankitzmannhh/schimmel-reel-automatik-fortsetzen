@@ -1,0 +1,113 @@
+{
+ "slug": "17_weihnachtsessen_kochen",
+ "title": "17_weihnachtsessen_kochen",
+ "date": "23.12.2026",
+ "series": "schimmel",
+ "number": 10,
+ "scenes": [
+  {
+   "title": [
+    [
+     "GANS IM OFEN,",
+     "ink"
+    ],
+    [
+     "FENSTER ZU?",
+     "accent"
+    ]
+   ],
+   "clips": [
+    {
+     "id": 7457,
+     "x": 0.5,
+     "ss": 0
+    },
+    {
+     "id": 267,
+     "x": 0.4,
+     "cue": "Töpfe",
+     "ss": 0
+    },
+    {
+     "id": 71710,
+     "x": 0.35,
+     "cue": "Fenster",
+     "ss": 0
+    }
+   ],
+   "say": "Gans im Ofen, drei Töpfe auf dem Herd und alle Fenster zu? Das gibt Ärger."
+  },
+  {
+   "title": [
+    [
+     "SO GEHT'S",
+     "ink"
+    ],
+    [
+     "BESSER",
+     "accent"
+    ]
+   ],
+   "clips": [
+    {
+     "id": 199840,
+     "x": 0.5,
+     "ss": 0
+    },
+    {
+     "id": 33256,
+     "x": 0.5,
+     "cue": "Deckel",
+     "ss": 0
+    },
+    {
+     "id": 95108,
+     "x": 0.7,
+     "cue": "damit",
+     "ss": 0
+    },
+    {
+     "id": 122354,
+     "x": 0.6,
+     "cue": "einmal",
+     "ss": 0
+    }
+   ],
+   "say": "Beim Kochen geht richtig viel Wasserdampf in die Luft. Deckel auf die Töpfe, Küchentür zu, damit der Dampf nicht durch die ganze Wohnung zieht. Und nach dem Kochen einmal kräftig stoßlüften."
+  },
+  {
+   "title": [
+    [
+     "MEHR",
+     "ink"
+    ],
+    [
+     "SCHIMMEL-TIPPS?",
+     "accent"
+    ]
+   ],
+   "clips": [
+    {
+     "id": 23219,
+     "x": 0.5,
+     "ss": 0
+    }
+   ],
+   "say": "Mehr Schimmel-Tipps? Dann folg mir."
+  }
+ ],
+ "caption": "Weihnachtsessen heißt: Töpfe dampfen, der Ofen läuft, die Scheiben beschlagen. 🍗\nDamit der Dampf nicht in die kalten Ecken der ganzen Wohnung zieht: Deckel drauf, Küchentür zu und nach dem Kochen einmal richtig stoßlüften.\nWas gibt's bei euch an Weihnachten? 👇",
+ "hashtags": [
+  "#schimmel",
+  "#schimmelvermeiden",
+  "#weihnachten",
+  "#kochen",
+  "#richtiglüften",
+  "#raumklima",
+  "#wohnungstipps",
+  "#mietwohnung",
+  "#hamburg",
+  "#luftfeuchtigkeit",
+  "#fyp"
+ ]
+}

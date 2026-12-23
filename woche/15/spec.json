@@ -1,0 +1,142 @@
+{
+ "slug": "15_essig_mythos",
+ "title": "Reel #15 – Essig Gegen",
+ "date": "So 27.12.2026",
+ "when": "2026-12-21T18:00",
+ "series": "schimmel",
+ "number": 11,
+ "scenes": [
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "ESSIG GEGEN",
+     "ink"
+    ],
+    [
+     "SCHIMMEL?",
+     "accent"
+    ]
+   ],
+   "emoji": "🍶",
+   "say": "Essig gegen Schimmel? Bitte nicht.",
+   "q": "vinegar bottle kitchen",
+   "clips": [
+    {
+     "id": 37187,
+     "x": 0.95,
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": [
+    [
+     "WARUM",
+     "ink"
+    ],
+    [
+     "NICHT?",
+     "accent"
+    ]
+   ],
+   "items": [
+    {
+     "text": "Kalk im Putz neutralisiert die Säure",
+     "cue": "Kalk"
+    },
+    {
+     "text": "Es bleibt Nahrung für neuen Schimmel",
+     "cue": "Nahrung"
+    }
+   ],
+   "say": "Auf Putz und Tapete reagiert die Säure mit dem Kalk und ist schnell wirkungslos. Was übrig bleibt, kann neuem Schimmel sogar als Nahrung dienen.",
+   "q": "plaster wall closeup",
+   "clips": [
+    {
+     "id": 209147,
+     "x": 0.5,
+     "ss": 0
+    },
+    {
+     "id": 23769,
+     "x": 0.35,
+     "cue": "neuem",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "BESSER:",
+     "ink"
+    ],
+    [
+     "80 % ALKOHOL",
+     "accent"
+    ]
+   ],
+   "emoji": "🧴",
+   "say": "Für kleine Stellen lieber achtzigprozentigen Alkohol nehmen, Handschuhe an, Fenster auf. Und dann die Ursache suchen.",
+   "q": "cleaning wall gloves",
+   "clips": [
+    {
+     "id": 85083,
+     "x": 0.55,
+     "ss": 0
+    },
+    {
+     "id": 1000,
+     "x": 0.9,
+     "cue": "Fenster",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    [
+     "MEHR",
+     "ink"
+    ],
+    [
+     "SCHIMMEL-TIPPS?",
+     "accent"
+    ]
+   ],
+   "button": "FOLGEN",
+   "sub": "Schimmelberater aus Hamburg",
+   "say": "Mehr Schimmel-Tipps? Dann folg mir.",
+   "q": "open window winter",
+   "clips": [
+    {
+     "id": 217105,
+     "x": 0.5,
+     "ss": 0
+    }
+   ]
+  }
+ ],
+ "caption": "Essig gegen Schimmel ist ein Klassiker – und leider ein schlechter Tipp. 🍶\nAuf kalkhaltigem Putz verpufft die Säure, und was übrig bleibt, kann neuem Schimmel sogar als Futter dienen.\nFür kleine Stellen empfiehlt das Umweltbundesamt Alkohol, ich nehme 80-prozentigen. Handschuhe, Maske, lüften, keine offene Flamme in der Nähe – und dann die Ursache finden.\nWelches Hausmittel hast du schon gehört? 👇",
+ "hashtags": [
+  "#schimmel",
+  "#schimmelvermeiden",
+  "#essig",
+  "#hausmittel",
+  "#richtiglüften",
+  "#raumklima",
+  "#wohnungstipps",
+  "#mietwohnung",
+  "#hamburg",
+  "#luftfeuchtigkeit",
+  "#fyp"
+ ],
+ "facts": [
+  "UBA-Schimmelleitfaden: Essig wird nicht empfohlen, auf kalkhaltigen Untergründen wird die Säure neutralisiert und kann als Nährstoff dienen.",
+  "UBA: Für kleine, oberflächliche Befälle 70–80 % Alkohol; auf Stefans fachliche Vorgabe werden 80 % genannt."
+ ]
+}

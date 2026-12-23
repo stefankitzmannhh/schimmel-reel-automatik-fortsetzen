@@ -1,0 +1,137 @@
+{
+ "slug": "37_keller_lueften",
+ "title": "Reel #37 – Keller lüften",
+ "date": "Mi 13.01.2027",
+ "when": "2027-01-13T18:00",
+ "series": "schimmel",
+ "number": 28,
+ "scenes": [
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "KELLER LÜFTEN",
+     "ink"
+    ],
+    [
+     "ABER WANN?",
+     "accent"
+    ]
+   ],
+   "say": "Den Keller lüftest du im Winter, nicht im Sommer.",
+   "clips": [
+    {
+     "id": 190162,
+     "x": 0.45,
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "SOMMERLUFT",
+     "ink"
+    ],
+    [
+     "MACHT IHN NASS",
+     "accent"
+    ]
+   ],
+   "say": "Im Sommer kommt warme, feuchte Luft auf kalte Wände, und schon wird es nass. Viele machen da den ganzen Tag das Fenster auf und wundern sich.",
+   "clips": [
+    {
+     "id": 45150,
+     "x": 0.6,
+     "ss": 0
+    },
+    {
+     "id": 209147,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "Wände"
+    },
+    {
+     "id": 1000,
+     "x": 0.85,
+     "ss": 0,
+     "cue": "Fenster"
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "JETZT IST",
+     "ink"
+    ],
+    [
+     "DIE BESTE ZEIT",
+     "accent"
+    ]
+   ],
+   "say": "Jetzt ist die Luft draußen kalt und trocken. Also kurz und kräftig lüften. Und Kartons nicht direkt an die Außenwand oder auf den Boden stellen.",
+   "clips": [
+    {
+     "id": 205614,
+     "x": 0.5,
+     "ss": 0
+    },
+    {
+     "id": 1000,
+     "x": 0.85,
+     "ss": 0,
+     "cue": "kurz"
+    },
+    {
+     "id": 197209,
+     "x": 0.75,
+     "ss": 0,
+     "cue": "Kartons"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    [
+     "MEHR",
+     "ink"
+    ],
+    [
+     "SCHIMMEL-TIPPS?",
+     "accent"
+    ]
+   ],
+   "button": "FOLGEN",
+   "sub": "Schimmelberater aus Hamburg",
+   "say": "Mehr Schimmel-Tipps? Dann folg mir.",
+   "clips": [
+    {
+     "id": 86867,
+     "x": 0.5,
+     "ss": 0
+    }
+   ]
+  }
+ ],
+ "caption": "Im Sommer Kellerfenster auf, damit es trocknet. Klingt logisch, geht aber nach hinten los. 📦\nWarme Luft bringt Wasser mit, und das bleibt an den kühlen Wänden hängen. Im Sommer also nur nachts oder früh morgens lüften, wenn es draußen kühler ist als im Keller. Jetzt im Winter hast du freie Bahn.\nWas lagert bei dir unten im Karton? 👇",
+ "hashtags": [
+  "#schimmel",
+  "#schimmelvermeiden",
+  "#richtiglüften",
+  "#raumklima",
+  "#wohnungstipps",
+  "#mietwohnung",
+  "#hamburg",
+  "#luftfeuchtigkeit",
+  "#keller",
+  "#kellerlüften",
+  "#fyp"
+ ],
+ "facts": [
+  "UBA: Kellerräume im Sommer nicht tagsüber lüften, sondern nur, wenn die Außenluft kühler ist als der Keller; Lagergut mit Abstand zu Wand und Boden."
+ ]
+}

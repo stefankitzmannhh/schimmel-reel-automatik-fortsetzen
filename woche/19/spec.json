@@ -1,0 +1,120 @@
+{
+ "slug": "19_vermieter_informieren",
+ "title": "Reel #19 – Schimmel Entdeckt?",
+ "date": "Di 29.12.2026",
+ "when": "2026-12-25T18:00",
+ "series": "schimmel",
+ "number": 13,
+ "scenes": [
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "SCHIMMEL ENTDECKT?",
+     "ink"
+    ],
+    [
+     "SAG'S SOFORT",
+     "accent"
+    ]
+   ],
+   "emoji": "🏠",
+   "say": "Du hast Schimmel in deiner Mietwohnung entdeckt? Dann sag sofort Bescheid.",
+   "q": "apartment wall corner",
+   "clips": [
+    {
+     "id": 217085
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": [
+    [
+     "SO MELDEST",
+     "ink"
+    ],
+    [
+     "DU ES RICHTIG",
+     "accent"
+    ]
+   ],
+   "items": [
+    {
+     "text": "Unverzüglich dem Vermieter melden",
+     "cue": "unverzüglich"
+    },
+    {
+     "text": "Fotos mit Datum machen",
+     "cue": "Fotos"
+    },
+    {
+     "text": "Schriftlich, nicht nur am Telefon",
+     "cue": "schriftlich"
+    }
+   ],
+   "say": "Als Mieter musst du Schimmel unverzüglich melden. Mach Fotos mit Datum und schreib es dem Vermieter, nicht nur am Telefon. Wer zu lange wartet, kann am Ende selbst haften.",
+   "q": "smartphone photo",
+   "clips": [
+    {
+     "id": 38084,
+     "x": 0.55,
+     "ss": 0
+    },
+    {
+     "id": 197,
+     "x": 0.95,
+     "cue": "schreib",
+     "ss": 0
+    },
+    {
+     "id": 34767,
+     "x": 0.5,
+     "cue": "Telefon",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    [
+     "MEHR",
+     "ink"
+    ],
+    [
+     "SCHIMMEL-TIPPS?",
+     "accent"
+    ]
+   ],
+   "button": "FOLGEN",
+   "sub": "Schimmelberater aus Hamburg",
+   "say": "Mehr Schimmel-Tipps? Dann folg mir.",
+   "q": "cozy living room",
+   "clips": [
+    {
+     "id": 114226,
+     "x": 0.5,
+     "ss": 0
+    }
+   ]
+  }
+ ],
+ "caption": "Schimmel entdeckt? Nicht abwarten, sondern melden. 🏠\nMieter müssen Mängel wie Schimmel unverzüglich anzeigen (§ 536c BGB). Am besten schriftlich, mit Fotos und Datum.\nWer zu lange wartet, riskiert, dass der Schaden größer wird – und dass er selbst dafür geradestehen muss.\nKeine Rechtsberatung, nur ein Tipp aus der Praxis. 👇",
+ "hashtags": [
+  "#schimmel",
+  "#schimmelvermeiden",
+  "#mietrecht",
+  "#vermieter",
+  "#richtiglüften",
+  "#raumklima",
+  "#wohnungstipps",
+  "#mietwohnung",
+  "#hamburg",
+  "#luftfeuchtigkeit",
+  "#fyp"
+ ],
+ "facts": [
+  "§ 536c BGB: Mieter muss Mängel unverzüglich anzeigen; bei Unterlassen Schadensersatzpflicht und Verlust von Minderungsrechten möglich."
+ ]
+}

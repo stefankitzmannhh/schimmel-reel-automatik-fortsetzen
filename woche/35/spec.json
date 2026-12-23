@@ -1,0 +1,137 @@
+{
+ "slug": "35_schimmel_gesundheit",
+ "title": "Reel #35 – Schimmel und Gesundheit",
+ "date": "Mo 11.01.2027",
+ "when": "2027-01-11T18:00",
+ "series": "schimmel",
+ "number": 26,
+ "scenes": [
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "HUSTEN",
+     "ink"
+    ],
+    [
+     "ZU HAUSE?",
+     "accent"
+    ]
+   ],
+   "say": "Zu Hause hustest du, im Urlaub nicht?",
+   "clips": [
+    {
+     "id": 61296,
+     "x": 0.55,
+     "ss": 0
+    },
+    {
+     "id": 59476,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "Urlaub"
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "KANN SCHIMMEL SEIN",
+     "ink"
+    ],
+    [
+     "MUSS ABER NICHT",
+     "accent"
+    ]
+   ],
+   "say": "Dahinter kann Schimmel stecken. Er kann Allergien auslösen und Asthma schlimmer machen. Beweisen lässt sich das aber nur beim Arzt, nicht aus dem Internet.",
+   "clips": [
+    {
+     "id": 34533,
+     "x": 0.3,
+     "ss": 0
+    },
+    {
+     "id": 49816,
+     "x": 0.8,
+     "ss": 0,
+     "cue": "Arzt"
+    },
+    {
+     "id": 197,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "Internet"
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "ZUM ARZT",
+     "ink"
+    ],
+    [
+     "UND SCHIMMEL WEG",
+     "accent"
+    ]
+   ],
+   "say": "Also geh zum Arzt und erzähl von dem Schimmel. Und der muss weg, egal ob du schon etwas merkst oder nicht.",
+   "clips": [
+    {
+     "id": 49808,
+     "x": 0.6,
+     "ss": 0
+    },
+    {
+     "id": 85081,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "weg,"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    [
+     "MEHR",
+     "ink"
+    ],
+    [
+     "SCHIMMEL-TIPPS?",
+     "accent"
+    ]
+   ],
+   "button": "FOLGEN",
+   "sub": "Schimmelberater aus Hamburg",
+   "say": "Mehr Schimmel-Tipps? Dann folg mir.",
+   "clips": [
+    {
+     "id": 86867,
+     "x": 0.5,
+     "ss": 0
+    }
+   ]
+  }
+ ],
+ "caption": "Ich bin Schimmelberater und kein Arzt. Deshalb ohne Panikmache: 🩺\nNicht jeder wird von Schimmel krank. Für Allergiker, Asthmatiker und Menschen mit schwachem Immunsystem kann er aber richtig unangenehm werden. In Wohnräumen gehört er immer beseitigt, vorsorglich.\nHast du so was bei dir schon mal bemerkt? 👇",
+ "hashtags": [
+  "#schimmel",
+  "#schimmelvermeiden",
+  "#richtiglüften",
+  "#raumklima",
+  "#wohnungstipps",
+  "#mietwohnung",
+  "#hamburg",
+  "#luftfeuchtigkeit",
+  "#gesundheit",
+  "#allergie",
+  "#fyp"
+ ],
+ "facts": [
+  "UBA/RKI: Schimmel kann allergische Reaktionen und Atemwegsbeschwerden auslösen oder verstärken; Befall in Innenräumen ist vorsorglich zu beseitigen."
+ ]
+}

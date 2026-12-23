@@ -1,0 +1,102 @@
+{
+ "slug": "22_gruss_heiligabend",
+ "title": "22_gruss_heiligabend",
+ "date": "24.12.2026",
+ "series": "gruss",
+ "number": "",
+ "scenes": [
+  {
+   "title": [
+    [
+     "MOIN AUS",
+     "ink"
+    ],
+    [
+     "HAMBURG",
+     "accent"
+    ]
+   ],
+   "clips": [
+    {
+     "id": 218405,
+     "x": 0.55,
+     "ss": 0
+    },
+    {
+     "id": 143882,
+     "x": 0.45,
+     "cue": "Hygrometer",
+     "ss": 0
+    }
+   ],
+   "say": "Moin aus Hamburg. Heute bleibt das Hygrometer mal links liegen."
+  },
+  {
+   "title": [
+    [
+     "FROHE",
+     "ink"
+    ],
+    [
+     "WEIHNACHTEN",
+     "accent"
+    ]
+   ],
+   "clips": [
+    {
+     "id": 142380,
+     "x": 0.25,
+     "ss": 0
+    },
+    {
+     "id": 3565,
+     "x": 0.2,
+     "cue": "Lasst",
+     "ss": 0
+    }
+   ],
+   "say": "Ich wünsch dir und deiner Familie einen schönen, ruhigen Heiligabend. Lasst es euch gut gehen."
+  },
+  {
+   "title": [
+    [
+     "UND WENN DIE",
+     "ink"
+    ],
+    [
+     "BUDE VOLL IST …",
+     "accent"
+    ]
+   ],
+   "clips": [
+    {
+     "id": 3152,
+     "x": 0.6,
+     "ss": 0
+    },
+    {
+     "id": 122354,
+     "x": 0.6,
+     "cue": "einmal",
+     "ss": 0
+    },
+    {
+     "id": 142926,
+     "x": 0.9,
+     "cue": "Frohe",
+     "ss": 0
+    }
+   ],
+   "say": "Und wenn die Bude heute Abend richtig voll ist, einmal kurz Fenster auf. Frohe Weihnachten."
+  }
+ ],
+ "caption": "Moin aus Hamburg! 🎄\nHeute gibt's von mir keinen Schimmel-Tipp, sondern einfach nur: Frohe Weihnachten! Ich wünsch dir und deinen Liebsten einen schönen, entspannten Heiligabend.\nUnd falls die Bude voll ist – einmal kurz Fenster auf. Kann ich mir nicht verkneifen. 😉",
+ "hashtags": [
+  "#froheweihnachten",
+  "#weihnachten",
+  "#hamburg",
+  "#moinmoin",
+  "#schimmelberater",
+  "#fyp"
+ ]
+}

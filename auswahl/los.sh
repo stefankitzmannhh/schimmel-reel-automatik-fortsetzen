@@ -1,0 +1,6 @@
+cd "$(dirname "$0")"; P="python3 ../engine/pixabay_auswahl.py"
+$P n1.jpg "opening window" "window handle" "wiping window" "foggy glass" "cold drink glass condensation" "alarm clock morning" "new year fireworks" "clock ticking"
+$P n2.jpg "thermometer" "radiator thermostat hand" "closing door" "christmas tree living room" "fir tree needles" "empty room corner" "curtains" "family home morning"
+$P n3.jpg "coughing" "doctor consultation" "sneezing" "microscope laboratory" "petri dish" "mold" "spray cleaning" "rubber gloves cleaning"
+$P n4.jpg "pipe leak" "water dripping faucet" "wet floor" "fan ventilator" "basement" "rain street" "rain window" "pouring water bucket"
+$P n5.jpg "bathroom" "shower" "frost window" "snow houses" "summer sun house" "living room" "plaster wall" "apartment building"

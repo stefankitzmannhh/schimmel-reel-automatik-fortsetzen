@@ -1,0 +1,137 @@
+{
+ "slug": "26_taupunkt_einfach",
+ "title": "Reel #26 – Die kalte Flasche",
+ "date": "Sa 02.01.2027",
+ "when": "2027-01-02T18:00",
+ "series": "schimmel",
+ "number": 17,
+ "scenes": [
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "DIE KALTE FLASCHE",
+     "ink"
+    ],
+    [
+     "ERKLÄRT SCHIMMEL",
+     "accent"
+    ]
+   ],
+   "say": "Eine kalte Flasche erklärt dir, warum Schimmel entsteht.",
+   "clips": [
+    {
+     "id": 7263,
+     "x": 0.2,
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "WARME LUFT",
+     "ink"
+    ],
+    [
+     "TRIFFT KALT",
+     "accent"
+    ]
+   ],
+   "say": "Kaum steht sie im warmen Zimmer, wird sie außen nass. Das Wasser kommt aus der Luft. Genau das passiert im Winter an deiner kalten Außenwand, nur siehst du es dort oft nicht.",
+   "clips": [
+    {
+     "id": 80136,
+     "x": 0.5,
+     "ss": 0
+    },
+    {
+     "id": 23219,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "Wasser"
+    },
+    {
+     "id": 2499,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "Winter"
+    },
+    {
+     "id": 209147,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "siehst"
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "WAND WARM",
+     "ink"
+    ],
+    [
+     "LUFT TROCKEN",
+     "accent"
+    ]
+   ],
+   "say": "Halt die Wand warm und die Luft trocken, dann bleibt auch die Wand trocken. Also heizen und lüften, beides.",
+   "clips": [
+    {
+     "id": 112514,
+     "x": 0.75,
+     "ss": 0
+    },
+    {
+     "id": 1000,
+     "x": 0.85,
+     "ss": 0,
+     "cue": "lüften"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    [
+     "MEHR",
+     "ink"
+    ],
+    [
+     "SCHIMMEL-TIPPS?",
+     "accent"
+    ]
+   ],
+   "button": "FOLGEN",
+   "sub": "Schimmelberater aus Hamburg",
+   "say": "Mehr Schimmel-Tipps? Dann folg mir.",
+   "clips": [
+    {
+     "id": 259050,
+     "x": 0.35,
+     "ss": 0
+    }
+   ]
+  }
+ ],
+ "caption": "Taupunkt klingt nach Physikstunde, ist aber ganz einfach. 🍾\nWarme Luft trägt viel Wasser. Trifft sie auf etwas Kaltes, bleibt das Wasser dort hängen. An der Flasche siehst du es, an der kalten Zimmerecke meist erst, wenn sie schwarz wird.\nWo beschlägt es bei dir zuerst? 👇",
+ "hashtags": [
+  "#schimmel",
+  "#schimmelvermeiden",
+  "#richtiglüften",
+  "#raumklima",
+  "#wohnungstipps",
+  "#mietwohnung",
+  "#hamburg",
+  "#luftfeuchtigkeit",
+  "#taupunkt",
+  "#physik",
+  "#fyp"
+ ],
+ "facts": [
+  "Taupunkt bei 20 °C und 50 % r. F.: rund 9,3 °C; bei 60 % rund 12 °C."
+ ]
+}

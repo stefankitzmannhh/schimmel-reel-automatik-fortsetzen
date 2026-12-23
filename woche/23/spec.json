@@ -1,0 +1,102 @@
+{
+ "slug": "23_gruss_erster_feiertag",
+ "title": "23_gruss_erster_feiertag",
+ "date": "25.12.2026",
+ "series": "gruss",
+ "number": "",
+ "scenes": [
+  {
+   "title": [
+    [
+     "ERSTER",
+     "ink"
+    ],
+    [
+     "WEIHNACHTSTAG",
+     "accent"
+    ]
+   ],
+   "clips": [
+    {
+     "id": 138130,
+     "x": 0.9,
+     "ss": 0
+    },
+    {
+     "id": 227128,
+     "x": 0.5,
+     "cue": "gegessen",
+     "ss": 0
+    },
+    {
+     "id": 238823,
+     "x": 0.5,
+     "cue": "genascht",
+     "ss": 0
+    }
+   ],
+   "say": "Erster Weihnachtstag. Bei uns wird gerade gegessen, gelacht und viel zu viel genascht."
+  },
+  {
+   "title": [
+    [
+     "DANKE",
+     "accent"
+    ],
+    [
+     "FÜRS DABEISEIN",
+     "ink"
+    ]
+   ],
+   "clips": [
+    {
+     "id": 143884,
+     "x": 0.5,
+     "ss": 0
+    },
+    {
+     "id": 202987,
+     "x": 0.6,
+     "cue": "Fragen",
+     "ss": 0
+    }
+   ],
+   "say": "Ich wollte einfach mal Danke sagen, dass du hier zuschaust und so viele Fragen in die Kommentare schreibst."
+  },
+  {
+   "title": [
+    [
+     "GENIESS DIE",
+     "ink"
+    ],
+    [
+     "FEIERTAGE",
+     "accent"
+    ]
+   ],
+   "clips": [
+    {
+     "id": 253998,
+     "x": 0.5,
+     "ss": 0
+    },
+    {
+     "id": 141964,
+     "x": 0.55,
+     "cue": "Wir",
+     "ss": 0
+    }
+   ],
+   "say": "Genieß die Feiertage mit deinen Leuten. Wir hören uns bald wieder."
+  }
+ ],
+ "caption": "Erster Weihnachtstag ⭐\nBei uns wird gerade gegessen, gelacht und genascht.\nIch sag einfach mal Danke, dass du hier zuschaust und mitdiskutierst. Genieß die Feiertage!",
+ "hashtags": [
+  "#froheweihnachten",
+  "#weihnachten",
+  "#hamburg",
+  "#moinmoin",
+  "#schimmelberater",
+  "#fyp"
+ ]
+}

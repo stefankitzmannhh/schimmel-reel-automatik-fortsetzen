@@ -1,0 +1,125 @@
+{
+ "slug": "30_weihnachtsbaum_ecke",
+ "title": "Reel #30 – Baum raus",
+ "date": "Mi 06.01.2027",
+ "when": "2027-01-06T18:00",
+ "series": "schimmel",
+ "number": 21,
+ "scenes": [
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "DER BAUM IST RAUS",
+     "ink"
+    ],
+    [
+     "SCHAU DAHINTER",
+     "accent"
+    ]
+   ],
+   "say": "Der Weihnachtsbaum fliegt raus? Dann guck dir gleich mal die Ecke an.",
+   "clips": [
+    {
+     "id": 93402,
+     "x": 0.6,
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "WOCHENLANG",
+     "ink"
+    ],
+    [
+     "KEINE WARME LUFT",
+     "accent"
+    ]
+   ],
+   "say": "Da stand wochenlang ein Baum mit Wasser im Ständer, oft direkt an der Außenwand. Die warme Luft kam kaum noch hin.",
+   "clips": [
+    {
+     "id": 93403,
+     "x": 0.0,
+     "ss": 0
+    },
+    {
+     "id": 209147,
+     "x": 0.5,
+     "ss": 0,
+     "cue": "Außenwand"
+    }
+   ]
+  },
+  {
+   "type": "emoji",
+   "title": [
+    [
+     "ECKE CHECKEN",
+     "ink"
+    ],
+    [
+     "SOFA ZURÜCK",
+     "accent"
+    ]
+   ],
+   "say": "Fühl unten an der Fußleiste, ob es klamm ist. Und wenn das Sofa zurückkommt, lass zur Außenwand zehn Zentimeter Platz.",
+   "clips": [
+    {
+     "id": 135165,
+     "x": 0.6,
+     "ss": 0
+    },
+    {
+     "id": 154140,
+     "x": 0.0,
+     "ss": 0,
+     "cue": "Sofa"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    [
+     "MEHR",
+     "ink"
+    ],
+    [
+     "SCHIMMEL-TIPPS?",
+     "accent"
+    ]
+   ],
+   "button": "FOLGEN",
+   "sub": "Schimmelberater aus Hamburg",
+   "say": "Mehr Schimmel-Tipps? Dann folg mir.",
+   "clips": [
+    {
+     "id": 86867,
+     "x": 0.5,
+     "ss": 0
+    }
+   ]
+  }
+ ],
+ "caption": "Heute oder in den nächsten Tagen fliegt bei vielen der Baum raus. 🎄\nBevor du alles wieder zurückschiebst: einmal in die Ecke schauen. Dunkle Punkte, muffiger Geruch, klamme Tapete? Dann erst mal trocknen lassen und frei halten.\nSteht dein Baum noch? 👇",
+ "hashtags": [
+  "#schimmel",
+  "#schimmelvermeiden",
+  "#richtiglüften",
+  "#raumklima",
+  "#wohnungstipps",
+  "#mietwohnung",
+  "#hamburg",
+  "#luftfeuchtigkeit",
+  "#weihnachtsbaum",
+  "#dreikönige",
+  "#fyp"
+ ],
+ "facts": [
+  "UBA: Möbel mit Abstand (mind. 5 bis 10 cm) zur Außenwand stellen, damit Raumluft zirkulieren kann."
+ ]
+}

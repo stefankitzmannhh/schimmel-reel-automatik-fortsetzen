@@ -1,0 +1,33 @@
+{
+ "slug": "02_stuhl_statt_leiter",
+ "title": "Reel #2 – Stuhl statt Leiter",
+ "date": "Di 08.12.2026",
+ "series": "sicherheit", "number": 1,
+ "scenes": [
+  {"type": "emoji", "title": [["DER GEFÄHRLICHSTE", "ink"], ["PLATZ ZU HAUSE?", "ink"], ["DER STUHL.", "red"]],
+   "emoji": "🪑", "stamp": true, "stamp_at": 1.6,
+   "say": "Die meisten Unfälle zu Hause passieren nicht beim Bohren. Sondern beim Draufsteigen."},
+  {"type": "compare", "title": [["NIMM DIE", "ink"], ["RICHTIGE LEITER", "accent"]],
+   "bad": {"emoji": "🪑", "label": "Stuhl, Hocker, Kiste", "at": 0.3},
+   "good": {"emoji": "🪜", "label": "Stehleiter", "cue": "Leiter"},
+   "say": "Drehstuhl, Hocker oder Getränkekiste kippen, rollen weg oder brechen. Hol dir lieber eine richtige Leiter."},
+  {"type": "checklist", "title": [["3 REGELN", "ink"], ["AUF DER LEITER", "accent"]],
+   "items": [{"text": "Spreizsicherung einrasten", "cue": "Spreizsicherung"},
+             {"text": "Oberste Stufe ist tabu", "cue": "oberste"},
+             {"text": "Gürtelschnalle bleibt zwischen den Holmen", "cue": "Gürtelschnalle"}],
+   "say": "Drei Regeln: Spreizsicherung einrasten. Die oberste Stufe ist tabu. Und deine Gürtelschnalle bleibt immer zwischen den Holmen – nicht seitlich rauslehnen."},
+  {"type": "emoji", "title": [["LIEBER UMSTELLEN", "ink"], ["ALS RUNTERFALLEN", "red"]],
+   "emoji": "🪜",
+   "say": "Lieber einmal runter und die Leiter umstellen, als einmal richtig runterfallen."},
+  {"type": "cta", "title": [["MEHR SICHERHEIT", "ink"], ["IM ALLTAG?", "ink"]],
+   "sub": "Malermeister · Arbeitssicherheit",
+   "say": "Mehr Tipps für mehr Sicherheit zu Hause? Dann folg mir."}
+ ],
+ "caption": "Gardine aufhängen, Lampe tauschen, schnell mal was vom Schrank holen – und dafür steigt man auf den Stuhl. Genau dabei passieren die meisten Stürze zu Hause. 🪜\nEine ordentliche Stehleiter kostet weniger als ein Tag im Krankenhaus. Und die drei Regeln aus dem Video merkst du dir in 10 Sekunden.\nWorauf bist du schon mal gestiegen, wo du hinterher dachtest: Puh, das war knapp? 👇",
+ "hashtags": ["#arbeitssicherheit", "#sicherheitzuhause", "#leiter", "#unfallverhütung", "#haushaltstipps", "#heimwerken", "#diy", "#sturzgefahr", "#handwerk", "#malermeister", "#tippsundtricks", "#fyp"],
+ "facts": [
+  "Stürze sind die häufigste Unfallart im Haus- und Freizeitbereich (BAuA, Unfallstatistik Heim und Freizeit).",
+  "Spreizsicherung muss gespannt sein; oberste Stufe/Sprosse einer Stehleiter nicht als Standfläche nutzen (DGUV Information 208-016).",
+  "Faustregel 'Gürtelschnalle zwischen den Holmen' = Körperschwerpunkt innerhalb der Leiter, kein seitliches Hinauslehnen (DGUV-Leiterhinweise)."
+ ]
+}
